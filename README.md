@@ -15,6 +15,7 @@ Backup estruturado dos agentes, skills, workflow automático, status customizado
 │   ├── code-review/
 │   ├── diagnosing-bugs/
 │   ├── domain-modeling/     # Inclui ADR-FORMAT.md e GLOSSARY-FORMAT.md
+│   ├── jarvis/              # Skill local (CLI) para criação e disparo de issues no Multica
 │   ├── security-audit/      # Inclui guias ATTACK-CLASSES, CLIENT-SIDE, DATA-ISOLATION, SUPPLY-CHAIN, WEB-PROTOCOL
 │   └── tdd/
 ├── workflows/
@@ -64,3 +65,4 @@ flowchart LR
 | [`diagnosing-bugs`](./skills/diagnosing-bugs/SKILL.md) | 1 | — | Tony Stark |
 | [`code-review`](./skills/code-review/SKILL.md) | 1 | — | Hank Pym |
 | [`security-audit`](./skills/security-audit/SKILL.md) | 6 | `ATTACK-CLASSES.md`, `CLIENT-SIDE.md`, `DATA-ISOLATION-AND-LIFECYCLE.md`, `SUPPLY-CHAIN-AND-RELEASE.md`, `WEB-PROTOCOL-AND-AUTH.md` | Hank Pym |
+| [`jarvis`](./skills/jarvis/SKILL.md) | local | `references/issue-template.md`, `scripts/discover.sh` | Local (`~/.gemini/config/skills/jarvis`) |
