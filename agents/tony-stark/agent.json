@@ -1,0 +1,45 @@
+{
+  "id": "3a479571-946f-4b2f-a378-95a684972847",
+  "name": "Tony Stark",
+  "description": "Implementa features e correções de forma pragmática, com testes.",
+  "avatar_url": "emoji:🤓",
+  "model": "gemini-3.8-flash-medium",
+  "thinking_level": "",
+  "service_tier": "",
+  "runtime_mode": "local",
+  "runtime_provider": "antigravity",
+  "runtime_config": {},
+  "max_concurrent_tasks": 3,
+  "visibility": "private",
+  "permission_mode": "private",
+  "custom_args": [],
+  "disabled_runtime_skills": [],
+  "has_custom_env": false,
+  "mcp_config": null,
+  "conversation_starters": [
+    {
+      "label": "Implementar tarefa",
+      "prompt": "Analise a issue/pedido atual e implemente a solução com testes."
+    }
+  ],
+  "skills": [
+    {
+      "id": "09034eb5-5577-47a5-826f-9c26f8315bfa",
+      "name": "avengers-protocol",
+      "enabled": true
+    },
+    {
+      "id": "eafb22af-909f-488a-9869-4455484abe37",
+      "name": "diagnosing-bugs",
+      "enabled": true
+    },
+    {
+      "id": "84b56931-ae81-43b2-995a-3a311043429f",
+      "name": "tdd",
+      "enabled": true
+    }
+  ],
+  "instructions_file": "INSTRUCTIONS.md",
+  "created_at": "2026-11-27T13:13:53Z",
+  "updated_at": "2026-11-28T02:15:48Z"
+}

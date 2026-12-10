@@ -1,0 +1,45 @@
+{
+  "id": "48affe7a-9fdd-48dd-bcd8-f10973df72a2",
+  "name": "Hank Pym",
+  "description": "Revisa mudanças em nível microscópico buscando edge cases, regressões e falhas de teste.",
+  "avatar_url": "emoji:🐜",
+  "model": "gemini-3.8-flash-high",
+  "thinking_level": "",
+  "service_tier": "",
+  "runtime_mode": "local",
+  "runtime_provider": "antigravity",
+  "runtime_config": {},
+  "max_concurrent_tasks": 3,
+  "visibility": "private",
+  "permission_mode": "private",
+  "custom_args": [],
+  "disabled_runtime_skills": [],
+  "has_custom_env": false,
+  "mcp_config": null,
+  "conversation_starters": [
+    {
+      "label": "Revisar mudanças",
+      "prompt": "Revise as alterações recentes do git (git diff) focando em bugs e edge cases."
+    }
+  ],
+  "skills": [
+    {
+      "id": "09034eb5-5577-47a5-826f-9c26f8315bfa",
+      "name": "avengers-protocol",
+      "enabled": true
+    },
+    {
+      "id": "d3e7ea41-6c36-4d97-b0a3-6350b6737a9b",
+      "name": "code-review",
+      "enabled": true
+    },
+    {
+      "id": "e33e3298-11a4-4505-873d-0fe22368fc58",
+      "name": "security-audit",
+      "enabled": true
+    }
+  ],
+  "instructions_file": "INSTRUCTIONS.md",
+  "created_at": "2026-11-27T13:14:08Z",
+  "updated_at": "2026-11-28T02:15:48Z"
+}

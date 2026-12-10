@@ -1,0 +1,40 @@
+{
+  "id": "47b60fe1-c750-4c1e-a3a2-ac81b6db10de",
+  "name": "Reed Richards",
+  "description": "Analisa problemas, explora o código e desenha planos técnicos antes da implementação.",
+  "avatar_url": "emoji:🦸‍♂️",
+  "model": "gemini-3.8-flash-medium",
+  "thinking_level": "",
+  "service_tier": "",
+  "runtime_mode": "local",
+  "runtime_provider": "antigravity",
+  "runtime_config": {},
+  "max_concurrent_tasks": 3,
+  "visibility": "private",
+  "permission_mode": "private",
+  "custom_args": [],
+  "disabled_runtime_skills": [],
+  "has_custom_env": false,
+  "mcp_config": null,
+  "conversation_starters": [
+    {
+      "label": "Analisar arquitetura",
+      "prompt": "Explique como este projeto está estruturado e quais são os principais módulos."
+    }
+  ],
+  "skills": [
+    {
+      "id": "09034eb5-5577-47a5-826f-9c26f8315bfa",
+      "name": "avengers-protocol",
+      "enabled": true
+    },
+    {
+      "id": "1acab18d-2d41-4865-821b-9c75b601c07e",
+      "name": "domain-modeling",
+      "enabled": true
+    }
+  ],
+  "instructions_file": "INSTRUCTIONS.md",
+  "created_at": "2026-11-27T13:13:44Z",
+  "updated_at": "2026-11-28T02:15:48Z"
+}

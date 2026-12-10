@@ -1,0 +1,101 @@
+[
+  {
+    "id": "8947c1da-6519-4d47-92c4-4342e33b28f6",
+    "key": "backlog",
+    "name": "Backlog",
+    "description": "Parked. Assigning an issue here never starts an agent run.",
+    "category": "backlog",
+    "color": "#6b7280",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  },
+  {
+    "id": "82a93eed-9b97-4cf5-aa56-c590f34d0389",
+    "key": "todo",
+    "name": "Todo",
+    "description": "Queued for work. Moving an issue here starts the assigned agent.",
+    "category": "todo",
+    "color": "#6b7280",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  },
+  {
+    "id": "41ef7e10-6d9c-4a09-92b9-fb3a73fe3ab1",
+    "key": "in_progress",
+    "name": "In Progress",
+    "description": "Actively being worked on.",
+    "category": "in_progress",
+    "color": "#f59e0b",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  },
+  {
+    "id": "b7a4cd0a-7643-45e5-b48b-812418978b99",
+    "key": "in_review",
+    "name": "In Review",
+    "description": "Work delivered, waiting on human review. Finalizes the autopilot run.",
+    "category": "in_review",
+    "color": "#22c55e",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  },
+  {
+    "id": "64391f66-91df-4f5d-b5d5-32df45953c4b",
+    "key": "blocked",
+    "name": "Blocked",
+    "description": "Stalled on an external dependency.",
+    "category": "blocked",
+    "color": "#ef4444",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  },
+  {
+    "id": "688d00f6-edaf-4127-b0a0-6b640baf35c8",
+    "key": "planning",
+    "name": "Planning",
+    "description": "",
+    "category": "in_progress",
+    "color": "#8b5cf6",
+    "icon": "circle",
+    "is_system": false,
+    "position": 1
+  },
+  {
+    "id": "03adb514-b980-4a32-8f5b-b4519b7c9477",
+    "key": "qa",
+    "name": "QA",
+    "description": "",
+    "category": "in_progress",
+    "color": "#06b6d4",
+    "icon": "three_quarters",
+    "is_system": false,
+    "position": 2
+  },
+  {
+    "id": "6de8704f-5671-4c35-ae7f-ef19aac7d2d6",
+    "key": "done",
+    "name": "Done",
+    "description": "Completed.",
+    "category": "done",
+    "color": "#3b82f6",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  },
+  {
+    "id": "b7427613-7e48-4969-83c9-cc95444146ad",
+    "key": "cancelled",
+    "name": "Cancelled",
+    "description": "Decided not to do.",
+    "category": "cancelled",
+    "color": "#6b7280",
+    "icon": "",
+    "is_system": true,
+    "position": 0
+  }
+]

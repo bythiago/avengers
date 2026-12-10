@@ -1,0 +1,13 @@
+{
+  "id": "eafb22af-909f-488a-9869-4455484abe37",
+  "name": "diagnosing-bugs",
+  "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+  "revision": 1,
+  "config": {},
+  "files": [],
+  "assigned_agents": [
+    "Tony Stark"
+  ],
+  "created_at": "2026-11-27T23:35:44Z",
+  "updated_at": "2026-11-27T23:35:44Z"
+}

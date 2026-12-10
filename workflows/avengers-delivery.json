@@ -1,0 +1,86 @@
+{
+  "id": "a747974c-7746-4d55-89ef-7b3e7033b513",
+  "name": "Avengers Delivery",
+  "description": "Fluxo automático dos Avengers: Planning (Reed) -> In Progress (Tony) -> In Review (Hank) -> QA (Thiago).",
+  "is_default": false,
+  "steps": [
+    {
+      "handler": {
+        "type": "none"
+      },
+      "instructions": "",
+      "status_key": "backlog"
+    },
+    {
+      "handler": {
+        "type": "none"
+      },
+      "instructions": "",
+      "status_key": "todo"
+    },
+    {
+      "handler": {
+        "id": "47b60fe1-c750-4c1e-a3a2-ac81b6db10de",
+        "type": "agent",
+        "name": "Reed Richards"
+      },
+      "instructions": "Siga o avengers-protocol e seu papel de arquiteto (somente leitura). Valide duplicatas e aderência ao código: se a issue já vier fechada, poste apenas validação curta (5–15 linhas) com deltas/riscos; se vier aberta/enxuta, poste plano técnico objetivo (máx. ~60–80 linhas) com checks proporcionais ao escopo. Ao concluir, apenas mova para in_progress (ou blocked se faltar decisão humana).",
+      "next_status_key": "in_progress",
+      "status_key": "planning"
+    },
+    {
+      "handler": {
+        "id": "3a479571-946f-4b2f-a378-95a684972847",
+        "type": "agent",
+        "name": "Tony Stark"
+      },
+      "instructions": "Siga o avengers-protocol e seu papel de implementador (tdd e diagnosing-bugs quando aplicável). Implemente a menor mudança limpa com checks proporcionais aos subprojetos tocados, faça push da branch, abra/atualize a PR, publique o bloco Evidências e apenas mova para in_review.",
+      "next_status_key": "in_review",
+      "status_key": "in_progress"
+    },
+    {
+      "back_status_key": "in_progress",
+      "handler": {
+        "id": "48affe7a-9fdd-48dd-bcd8-f10973df72a2",
+        "type": "agent",
+        "name": "Hank Pym"
+      },
+      "instructions": "Siga o avengers-protocol e seu papel de revisor (somente leitura, code-review + security-audit em Guidance mode). Valide o ref/SHA exato da entrega com checks proporcionais ao diff, inicie o comentário com 'Veredito: APROVADO' ou 'Veredito: AJUSTES NECESSÁRIOS' e apenas mova para qa (se aprovado) ou in_progress (se houver Bloqueante).",
+      "next_status_key": "qa",
+      "status_key": "in_review"
+    },
+    {
+      "back_status_key": "in_progress",
+      "handler": {
+        "id": "bb8daa0a-4abc-484b-b443-9dd53fe94a50",
+        "type": "member"
+      },
+      "instructions": "",
+      "next_status_key": "done",
+      "status_key": "qa"
+    },
+    {
+      "handler": {
+        "type": "none"
+      },
+      "instructions": "",
+      "status_key": "blocked"
+    },
+    {
+      "handler": {
+        "type": "none"
+      },
+      "instructions": "",
+      "status_key": "done"
+    },
+    {
+      "handler": {
+        "type": "none"
+      },
+      "instructions": "",
+      "status_key": "cancelled"
+    }
+  ],
+  "created_at": "2026-11-27T13:49:35Z",
+  "updated_at": "2026-11-28T02:16:02Z"
+}

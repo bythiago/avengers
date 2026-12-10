@@ -1,0 +1,19 @@
+{
+  "id": "e33e3298-11a4-4505-873d-0fe22368fc58",
+  "name": "security-audit",
+  "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Guidance mode by default for PR reviews.",
+  "revision": 6,
+  "config": {},
+  "files": [
+    "ATTACK-CLASSES.md",
+    "CLIENT-SIDE.md",
+    "DATA-ISOLATION-AND-LIFECYCLE.md",
+    "SUPPLY-CHAIN-AND-RELEASE.md",
+    "WEB-PROTOCOL-AND-AUTH.md"
+  ],
+  "assigned_agents": [
+    "Hank Pym"
+  ],
+  "created_at": "2026-11-27T23:48:06Z",
+  "updated_at": "2026-11-27T23:48:06Z"
+}
